@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T04:05:47.145681+00:00",
+  "timestamp": "2026-12-27T12:35:58.862331+00:00",
   "channels": [
     {
       "url": "https://raw.githubusercontent.com/liketolivefree/kobabi/main/sub.txt",
@@ -8,11 +8,11 @@
         "total_configs": 7744,
         "valid_configs": 59,
         "unique_configs": 59,
-        "avg_response_time": 0.03,
+        "avg_response_time": 0.28,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 75.14,
-        "last_success": "2026-12-27T04:05:47.144189+00:00",
+        "overall_score": 74.77,
+        "last_success": "2026-12-27T12:35:58.861342+00:00",
         "protocol_counts": {
           "wireguard://": 0,
           "hysteria2://": 0,
